@@ -1,15 +1,17 @@
 let index = 0;
 const track = document.querySelector('.card-track');
 const cards = track.children;
-const cardsPerView = 4;
 
-    function slide(direction) {
-        const maxIndex = cards.length - cardsPerView;
-        index += direction;
+function slide(direction) {
+    const wrapper = document.querySelector('.slider-wrapper');
+    const cardWidth = cards[0].offsetWidth + 15;
+    const cardsPerView = Math.max(1, Math.floor(wrapper.offsetWidth / cardWidth));
+    const maxIndex = Math.max(0, cards.length - cardsPerView);
 
-        if (index < 0) index = 0;
-        if (index > maxIndex) index = maxIndex;
+    index += direction;
 
-        const cardWidth = cards[0].offsetWidth + 15;
-        track.style.transform = `translateX(-${index * cardWidth}px)`;
-    }
+    if (index < 0) index = 0;
+    if (index > maxIndex) index = maxIndex;
+
+    track.style.transform = `translateX(-${index * cardWidth}px)`;
+}
