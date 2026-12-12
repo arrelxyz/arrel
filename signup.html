@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>netflix.com/signup</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 27px 200px;
+            width: 100%;
+            box-sizing: border-box;
+            border-bottom: 1px solid rgb(187, 186, 186);
+            margin-bottom: 20px;
+        }
+
+        .navbar h3 {
+            color: #E50914;
+            font-size: 32px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: 700;
+            letter-spacing: -1px;
+        }
+
+        .navbar a {
+            color: #221f1f;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: bold;
+        }
+        .mid{
+            max-width: 400px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            margin-bottom: 40px;
+            flex: 1;
+        }
+        .btn{
+            width: 100%;
+            padding: 17px 0;
+            background-color: red;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            margin-top: 20px;
+            font-family:  'Arial' , Helvetica, sans-serif;
+            font-weight: 550;
+            font-size: 20px;
+        }
+        .finish{
+            font-family:  'Arial' , Helvetica, sans-serif;
+            font-weight: 750;
+            font-size: 30px;
+        }
+        .prg{
+            font-size: 17px;
+        }
+        footer {
+            background-color: whitesmoke;
+            flex-shrink: 0;
+            color: #555;
+            font-size: 14px;
+        }
+        .up{
+            margin-left: 80px;
+            margin-top: 40px;
+            margin-bottom: 10px;
+        }
+        .up a {
+            color: #221f1f;
+            text-decoration: underline;
+            font-weight: bold;
+        }
+        .down{
+            padding: 20px 80px 60px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            max-width: 500px;
+        }
+        .down a {
+            color: #221f1f;
+            text-decoration: underline;
+            font-size: 14px;
+        }
+        .down a:hover {
+            color: #000;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <h3>NETFLIX</h3>
+        <a href="signin.html">Sign In</a>
+    </nav>
+
+    <main class="mid">
+        <p>Step <b>1</b> of <b>3</b></p>
+        <br>
+        <h3 class="finish">Finish setting up your account</h3>
+        <br>
+        <p class="prg">Netflix is personalized for you. Create a password to watch on any device at any time.</p>
+        <button type="submit" class="btn">Next</button>
+    </main>
+
+    <footer>
+        <div class="up">
+            <a href="contact.html">Questions? Contact Us</a>
+        </div>
+        <div class="down">
+            <a href="oops.html" target="_blank">FAQ</a>
+            <a href="oops.html" target="_blank">Help Center</a>
+            <a href="oops.html" target="_blank">Terms of Use</a>
+            <a href="oops.html" target="_blank">Privacy</a>
+            <a href="oops.html" target="_blank">Cookie Preferences</a>
+            <a href="oops.html" target="_blank">Corporate Information</a>
+        </div>
+    </footer>
+</body>
+</html>

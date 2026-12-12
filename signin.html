@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>netflix.com/login</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .bg{
+            background: linear-gradient(180deg,  rgb(58, 4, 4), black);
+            min-height: 100vh;
+        }
+        fieldset{
+            border: 0px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 70vh;
+            margin: 0;
+        }
+        fieldset h2 {
+            color: white;
+            font-size: 30px;
+        }
+        fieldset a{
+            text-decoration: none;
+            color: grey;
+            font-size: 20px;
+            margin-left: -45px;
+        }
+        fieldset input {
+            padding: 20px 120px;
+            background-color: rgb(68, 67, 67);
+            border: 1px;
+        }
+        fieldset button{
+            padding: 20px 178px;
+            background-color: #E50914;
+            border: 1px;
+        }
+        .name{
+            color: #E50914;
+            margin-bottom: 25px;
+            padding-top: 20px;
+            font-family: 'Anton', sans-serif;
+            font-size: 40px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            transform: scaleY(1.20);
+            margin-left: 150px;
+        }
+        footer {
+            background-color: #000000;
+            padding: 40px 80px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+           
+            margin: 0 auto;
+        }
+
+        footer a {
+            color: grey;
+            font-size: 13px;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+        .prg{
+            color: grey;
+            margin-top: 15px;
+        }
+        hr{
+            border: none;
+            height: 0.1px;
+            background-color: grey;
+            margin-bottom: 50px;
+        }
+    </style>
+</head>
+<body>
+    <main class="bg">
+       <nav>
+          <h2 class="name">NETFLIX</h2>
+       </nav> 
+       <hr>
+        <fieldset>
+          <h2>Enter your info to sign in</h2>
+          <a href="signup.html">Or get started with a new account.</a>
+          <br><br>
+         <input id="" placeholder="Email or mobile number">
+         <p></p>
+         <br>
+         <button type="button">Continue</button>
+         <br><br>
+   
+          <select>
+           <option>Get Help</option>
+          </select>
+          <p class="prg">This page is protected by Google reCAPTCHA to ensure you're not a bot.</p>
+        </fieldset>
+    </main>
+   
+   <footer>
+    <a href="contact.html">Questions? Contact Us</a>
+    <a href="oops.html" target="_blank">FAQ</a>
+    <a href="oops.html" target="_blank">Help Center</a>
+    <a href="oops.html" target="_blank">Terms of Use</a>
+    <a href="oops.html" target="_blank">Privacy</a>
+    <a href="oops.html" target="_blank">Cookie Preferences</a>
+    <a href="oops.html" target="_blank">Corporate Information</a>
+   </footer>
+</body>
+</html>
